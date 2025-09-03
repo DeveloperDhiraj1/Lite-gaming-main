@@ -1,0 +1,124 @@
+ h1 { margin-top: 10px;
+      color: #0b0a0a; /* Change text color */
+      font-size: 79px; /* Change font size */
+      font-weight: bold; /* Adjust font weight */
+      text-align: center; /* Align text */
+      /* Add more styles as needed */
+    }
+
+ .scoreBoard {
+      font-family: Arial, sans-serif;
+      border: 2px solid #ebd31c;
+      color: rgb(26, 108, 179);
+      background-color: rgba(236, 221, 16, 0.5);
+      border-radius: 8px;
+      width: 300px;
+      margin: 0 auto;
+      padding: 10px;
+      text-align: center;
+    }
+    .scoreBoard:hover{
+      transition: box-shadow 0.3s ease-in-out;
+      box-shadow: 0 0 10px 2px #65cff9;
+    }
+
+/*popup*/
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+.popupp {
+  display: none;
+  position:fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.popupp-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+
+
+body {
+    text-align: center;
+    background-image:url('backbg.jpg');
+    
+  }
+  
+  .choice-button {
+    height: 100px;
+    width: 100px;
+    border: none;
+    margin: 10px;
+    background-color: rgb(239, 244, 236);
+    border-radius: 40px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease-in-out;
+    box-shadow: 0 0 10px 2px #090909;
+  }
+  
+  .choice-image {
+    height: 75px;
+    width: 75px;
+    border-radius:20px ;
+   
+  }
+  .choice-button:hover {
+    box-shadow: 0 0 10px 4px green;
+    height: 100px;
+    width: 110px;
+
+  }
+
+
+  .reset{
+    background-color: #3498db; /* Change to your desired color */
+    color: white; /* Text color */
+    border: none; /* Remove default button border */
+    padding: 10px 20px; /* Adjust padding as needed */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+
+  }
+  .reset:hover{
+    transition: box-shadow 0.3s ease-in-out;
+    box-shadow: 0 0 10px 2px #e43c13;
+  }
